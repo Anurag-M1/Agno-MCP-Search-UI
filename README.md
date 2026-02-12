@@ -4,6 +4,7 @@ A Python project that connects an Agno agent to MCP servers and lets you query t
 
 - A web UI (`Streamlit`)
 - Two CLI scripts (`Airbnb` and `Firecrawl`)
+- live : https://agno-mcp-search-ui.onrender.com
 
 <img width="828" height="599" alt="Agno MCP" src="https://github.com/user-attachments/assets/cc0140be-498c-4210-9271-cc7ea71fcedf" />
 
