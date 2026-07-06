@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/anurag-m1-agno-mcp-search-ui-badge.png)](https://mseep.ai/app/anurag-m1-agno-mcp-search-ui)
+
 # Agno MCP Search UI
 
 A Python project that connects an Agno agent to MCP servers and lets you query them from:
